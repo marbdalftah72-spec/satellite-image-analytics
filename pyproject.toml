@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "satellite-image-analytics"
+version = "1.0.0"
+description = "Standard-library-only satellite image analytics platform"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Ammar Abdel Fattah (عمار عبد الفتاح)" }]
+dependencies = []
+
+[project.scripts]
+satellite-analytics = "satellite_image_analytics.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
