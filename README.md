@@ -44,7 +44,7 @@ in larger pipelines or to adapt to real raster readers later.
 ## Quick start
 
 ```bash
-cd project50-satellite-image-analytics
+cd satellite-image-analytics
 PYTHONPATH=src python3 -m satellite_image_analytics.cli demo
 PYTHONPATH=src python3 -m satellite_image_analytics.cli indices --red 0.08 --nir 0.45 --green 0.12 --swir 0.20 --blue 0.05
 PYTHONPATH=src python3 -m satellite_image_analytics.cli analyze
@@ -113,4 +113,4 @@ MIT — see [LICENSE](LICENSE).
 
 ![Satellite Image Analytics repository card](https://github-readme-stats.vercel.app/api/pin/?username=marbdalftah72-spec&repo=satellite-image-analytics&theme=tokyonight&hide_border=true)
 
-[🌐 Portfolio](https://marbdalftah72-spec.github.io/portfolio/) · [💼 LinkedIn](https://www.linkedin.com/in/ammar-abdelfttah-4279b0325/) · [🐙 GitHub Profile](https://github.com/marbdalftah72-spec)
+[🌐 Portfolio](https://marbdalftah72-spec.github.io/portfolio/) · [💼 LinkedIn](https://www.linkedin.com/in/ammar-abdelfattah-ai/) · [🐙 GitHub Profile](https://github.com/marbdalftah72-spec)
